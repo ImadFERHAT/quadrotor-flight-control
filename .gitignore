@@ -6,11 +6,17 @@ venv/
 __pycache__/
 *.pyc
 
+# C++ build files
+cpp/build/
+*.o
+*.out
+
 # VS Code local settings
 .vscode/
 
 # Operating system
 .DS_Store
+Thumbs.db
 
 # Temporary files
 *.log
